@@ -9,6 +9,8 @@ metadata:
 
 # vault-keeper
 
+作者：[Scott · SCT 出海](https://sctcamp.com/about)。
+
 **vault-keeper 是知识库的管家：规则放在 agent 一定会读的地方，格式和同步交给脚本，每次用每次整理。**
 它解决四件事：agent 写进 Obsidian 后没人提交、agent 不知道库里已经有什么所以不链接、frontmatter 和双链越写越乱、两台电脑各一份。适用于任何 Obsidian 或纯 Markdown 库，Claude Code、Codex 等所有 agent。不删任何东西，git 永不 force。
 
